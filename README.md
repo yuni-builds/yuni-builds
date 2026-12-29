@@ -18,3 +18,8 @@ Building end-to-end web products, **agentic AI systems**, and high-performance c
 
 ### Featured Builds
 - **[genrank-aeo-clinic](https://github.com/yuni-builds/genrank-aeo-clinic)** — AI search visibility & AEO diagnostic engine powered by GenRank API v2 (`Python · Flask`)
+
+---
+
+### Latest Daily Digest
+- [2026-12-29 — MCP goes first-party (FastAPI `app.mcp()`), WebMCP heads to Chrome 162, Claude 5.6, and a clay kit for coding agents](digests/2026-12-29.md)
