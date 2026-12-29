@@ -1,25 +1,23 @@
 # Hi, I'm Yuni 👋
 
-**AI Product & Software Engineer** · South Korea
+**AI Systems & Software Engineer** · South Korea
 
-Building end-to-end web products, **agentic AI systems**, and high-performance cloud interfaces.
+Designing **agentic AI workflows**, context-engineered LLM systems, and scalable cloud applications.
 
 ---
 
-### Focus (2026)
-- **Agentic AI & Context Engineering** — tool-use orchestration, MCP workflows, structured outputs, and automated evals
-- **Modern Full-Stack Web** — TypeScript, React, Python, streaming UI, and scalable cloud architecture
-- **Interactive & 3D Web Systems** — high-FPS browser rendering, Web performance, and AI-assisted DX
+### Focus
+- **Agentic AI & MCP** — tool-use orchestration, Model Context Protocol servers, and structured outputs
+- **Context Engineering & Evals** — automated evaluation pipelines, retrieval, and reliability guardrails
+- **Cloud & Full-Stack Systems** — Python, TypeScript, real-time streaming APIs, and distributed web architecture
 
 ### Stack
-- **Languages & Web:** TypeScript · Python · React · JavaScript (ES6+) · Streaming APIs · REST
-- **AI Engineering:** Agentic Workflows · MCP · Tool Calling · LLM Evals · Context Engineering
-- **Infra & Quality:** GitHub Actions · Automated Testing · Observability · Performance Tuning
+- **AI & Agents:** Agentic Workflows · MCP · LLM Evals · Context Engineering · Tool Calling
+- **Core Engineering:** Python · TypeScript · FastAPI / Flask · Streaming APIs · REST
+- **Infra & Reliability:** GitHub Actions · Automated Testing · Observability · Cloud Architecture
 
 ### Featured Builds
 - **[genrank-aeo-clinic](https://github.com/yuni-builds/genrank-aeo-clinic)** — AI search visibility & AEO diagnostic engine powered by GenRank API v2 (`Python · Flask`)
 
----
-
 ### Latest Daily Digest
-- [2026-12-29 — MCP goes first-party (FastAPI `app.mcp()`), WebMCP heads to Chrome 162, Claude 5.6, and a clay kit for coding agents](digests/2026-12-29.md)
+- [2026-12-29 — FastAPI Native MCP, WebMCP Intent to Ship, Claude 5.6 & claymation](digests/2026-12-29.md)
