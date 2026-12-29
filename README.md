@@ -1,20 +1,20 @@
 # Hi, I'm Yuni 👋
 
-**Frontend & AI-Native Software Engineer** · South Korea
+**Software & AI Product Engineer** · South Korea
 
-Building clean, high-performance web applications and practical AI workflows.
+Building end-to-end web products, scalable cloud interfaces, and practical **AI-native / agentic workflows**.
 
 ---
 
 ### What I Build
-- Interactive, scalable frontend interfaces with **TypeScript, React & modern JavaScript**
-- Web performance, clean UI architecture, and automated testing workflows
-- **AI-assisted developer tools** & LLM-powered web utilities
+- **End-to-End Web Products** with TypeScript, React, Python & Flask
+- **AI-Native & Agentic Workflows** — LLM-powered diagnostics, automation, and developer tools
+- **Reliable Cloud Systems** — performance optimization, clean architecture, and automated testing
 
 ### Tech Stack
-- **Frontend:** TypeScript · JavaScript (ES6+) · React · HTML5 · CSS3 · Web Performance
-- **Backend & AI:** Python · Flask · REST APIs · LLM Workflows · AI Agents
-- **Engineering:** Git · GitHub Actions · Unit Testing · Clean Architecture
+- **Core:** TypeScript · Python · JavaScript (ES6+) · React · Flask
+- **Web & Architecture:** REST APIs · Web Performance · HTML5 · CSS3 · C++
+- **AI & Automation:** LLM APIs · Agentic Workflows · GitHub Actions · Unit Testing
 
 ### Featured Projects
 - **[genrank-aeo-clinic](https://github.com/yuni-builds/genrank-aeo-clinic)** — AI visibility & AEO diagnostic web app powered by GenRank API v2 (Python · Flask)
