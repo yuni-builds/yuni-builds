@@ -1,20 +1,20 @@
 # Hi, I'm Yuni 👋
 
-**Software & AI Product Engineer** · South Korea
+**AI Product & Software Engineer** · South Korea
 
-Building end-to-end web products, scalable cloud interfaces, and practical **AI-native / agentic workflows**.
+Building end-to-end web products, **agentic AI systems**, and high-performance cloud interfaces.
 
 ---
 
-### What I Build
-- **End-to-End Web Products** with TypeScript, React, Python & Flask
-- **AI-Native & Agentic Workflows** — LLM-powered diagnostics, automation, and developer tools
-- **Reliable Cloud Systems** — performance optimization, clean architecture, and automated testing
+### Focus (2026)
+- **Agentic AI & Context Engineering** — tool-use orchestration, MCP workflows, structured outputs, and automated evals
+- **Modern Full-Stack Web** — TypeScript, React, Python, streaming UI, and scalable cloud architecture
+- **Interactive & 3D Web Systems** — high-FPS browser rendering, Web performance, and AI-assisted DX
 
-### Tech Stack
-- **Core:** TypeScript · Python · JavaScript (ES6+) · React · Flask
-- **Web & Architecture:** REST APIs · Web Performance · HTML5 · CSS3 · C++
-- **AI & Automation:** LLM APIs · Agentic Workflows · GitHub Actions · Unit Testing
+### Stack
+- **Languages & Web:** TypeScript · Python · React · JavaScript (ES6+) · Streaming APIs · REST
+- **AI Engineering:** Agentic Workflows · MCP · Tool Calling · LLM Evals · Context Engineering
+- **Infra & Quality:** GitHub Actions · Automated Testing · Observability · Performance Tuning
 
-### Featured Projects
-- **[genrank-aeo-clinic](https://github.com/yuni-builds/genrank-aeo-clinic)** — AI visibility & AEO diagnostic web app powered by GenRank API v2 (Python · Flask)
+### Featured Builds
+- **[genrank-aeo-clinic](https://github.com/yuni-builds/genrank-aeo-clinic)** — AI search visibility & AEO diagnostic engine powered by GenRank API v2 (`Python · Flask`)
