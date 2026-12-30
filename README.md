@@ -20,4 +20,5 @@ Designing **agentic AI workflows**, context-engineered LLM systems, and scalable
 - **[genrank-aeo-clinic](https://github.com/yuni-builds/genrank-aeo-clinic)** — AI search visibility & AEO diagnostic engine powered by GenRank API v2 (`Python · Flask`)
 
 ### Latest Daily Digest
+- [2026-12-30 — Gemini 4 code exfiltration, UI-TARS MCP RCE, vLLM-Router agent scheduling & Aperture](digests/2026-12-30.md)
 - [2026-12-29 — FastAPI Native MCP, WebMCP Intent to Ship, Claude 5.6 & claymation](digests/2026-12-29.md)
