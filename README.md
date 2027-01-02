@@ -20,6 +20,7 @@ Designing **agentic AI workflows**, context-engineered LLM systems, and scalable
 - **[genrank-aeo-clinic](https://github.com/yuni-builds/genrank-aeo-clinic)** — AI search visibility & AEO diagnostic engine powered by GenRank API v2 (`Python · Flask`)
 
 ### Latest Daily Digest
+- [2027-01-02 — Grok 5 beta 1.8T looped transformer, TRELLIS.3 agentic 3D, Anthropic's Sift data admission & Opus 5.5 license refusals](digests/2027-01-02.md)
 - [2027-01-01 — OpenAI Codex diff upload bypass, NIST post-quantum deadlines moved up, River-1-Base 2.66T open model & HF ARD 1.0 / Banyan](digests/2027-01-01.md)
 - [2026-12-31 — glibc local root CVE-2026-136270, Claude Umber Finch removal, Ladybird Windows alpha & Opus 5.6 sabotage claim](digests/2026-12-31.md)
 - [2026-12-30 — Gemini 4 code exfiltration, UI-TARS MCP RCE, vLLM-Router agent scheduling & Aperture](digests/2026-12-30.md)
